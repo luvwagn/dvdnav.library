@@ -82,7 +82,8 @@ make lha        build/dvdnav.lha for Aminet
 ```
 
 Needs [AmigaPorts' m68k-amigaos-gcc](https://github.com/AmigaPorts/m68k-amigaos-gcc)
-16.2 (rc24 or later; the continuation of bebbo's amiga-gcc) with libnix, a
+16.2 (rc24 or later, built and tested with rc28; the continuation of
+bebbo's amiga-gcc) with libnix, a
 C compiler and Python 3 on the build computer, and for the tests amitools'
 vamos.
 
